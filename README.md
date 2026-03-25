@@ -1,2 +1,1 @@
-# ai-learning-journal
-Documenting my journey learning Python, MongoDB, and AI
+Hi, I'm J. Vasquez — Senior Project Manager and AI practitioner based in San Antonio, TX. This repo documents my hands-on journey learning Python, MongoDB Atlas, and AI development. I write about AI in high-stakes operational environments at High Stakes AI on Substack. Follow along.
